@@ -7,8 +7,8 @@
 // fetch() when the dashboard itself is served over https://).
 
 const SERVICES = [
-  { name: "Emby", url: "http://140.245.205.16:8096" },
-  { name: "qBittorrent", url: "http://140.245.205.16:8080" },
+  { name: "Jellyfin", url: "http://140.245.205.16:8090" },
+  { name: "AriaNg", url: "http://140.245.205.16:8080" },
   { name: "File Browser", url: "http://140.245.205.16:8081" },
 ];
 
